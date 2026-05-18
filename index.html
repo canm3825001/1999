@@ -6,12 +6,6 @@
   <title>Lê Mạnh Can — Kỹ sư Vật liệu | Chuyên gia Phòng Thí Nghiệm</title>
   <meta name="description" content="Hồ sơ chuyên gia của Lê Mạnh Can — Kỹ sư Vật liệu, Phó Phòng Thí Nghiệm Nam Việt. Giao thoa giữa tư duy khoa học sắc bén và tâm hồn văn hóa Á Đông." />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS qua CDN (không cần build) -->
   <script src="https://cdn.tailwindcss.com"></script>
 
   <style>
@@ -28,16 +22,18 @@
 
     html { scroll-behavior: smooth; }
 
+    /* Khóa cứng font Arial chuẩn cho toàn bộ trang web để chống lỗi dấu */
+    body, html, *, .font-serif {
+      font-family: Arial, Helvetica, sans-serif !important;
+    }
+
     body {
-      font-family: "Be Vietnam Pro", system-ui, sans-serif;
       background-color: #0b1320;
       color: #f5efe2;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
       margin: 0;
     }
-
-    .font-serif { font-family: "Cormorant Garamond", "Times New Roman", serif; }
 
     .text-gold-gradient {
       background: linear-gradient(135deg, #d4b06a 0%, #b08a4a 50%, #8a6b32 100%);
@@ -85,14 +81,8 @@
       height: 28px;
       border: 2px solid #d4b06a;
     }
-    .portrait-frame::before {
-      top: -12px; left: -12px;
-      border-right: none; border-bottom: none;
-    }
-    .portrait-frame::after {
-      bottom: -12px; right: -12px;
-      border-left: none; border-top: none;
-    }
+    .portrait-frame::before { top: -12px; left: -12px; border-right: none; border-bottom: none; }
+    .portrait-frame::after { bottom: -12px; right: -12px; border-left: none; border-top: none; }
 
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(24px); }
@@ -112,7 +102,6 @@
       height: 56px;
       background: #8b2727;
       color: #f5efe2;
-      font-family: "Cormorant Garamond", serif;
       font-weight: 700;
       letter-spacing: 0.1em;
       box-shadow: 0 0 0 2px #f5efe2, 0 0 0 3px #8b2727;
@@ -129,54 +118,38 @@
     }
 
     .poem-line {
-      font-family: "Cormorant Garamond", serif;
       font-style: italic;
       letter-spacing: 0.02em;
     }
 
     .drop-cap::first-letter {
-      font-family: "Cormorant Garamond", serif;
-      font-size: 4.5rem;
-      font-weight: 700;
+      font-size: 4.2rem;
+      font-weight: 800;
       color: #d4b06a;
       float: left;
-      margin-right: 0.75rem;
-      line-height: 1;
-      margin-top: 0.25rem;
+      margin-right: 0.6rem;
+      line-height: 0.9;
+      margin-top: 0.1rem;
     }
 
-    ::selection {
-      background: #b08a4a;
-      color: #0b1320;
-    }
+    ::selection { background: #b08a4a; color: #0b1320; }
 
-    /* Achievement timeline alternating */
     @media (min-width: 768px) {
       .timeline-row:nth-child(even) .timeline-card {
-        margin-left: 2rem;
-        margin-right: 0;
-        text-align: left;
-        grid-column: 2;
+        margin-left: 2rem; margin-right: 0; text-align: left; grid-column: 2;
       }
       .timeline-row:nth-child(odd) .timeline-card {
-        margin-right: 2rem;
-        margin-left: 0;
-        text-align: right;
-        grid-column: 1;
+        margin-right: 2rem; margin-left: 0; text-align: right; grid-column: 1;
       }
     }
   </style>
 </head>
 <body class="min-h-screen bg-[#0b1320] text-[#f5efe2]">
 
-  <!-- ============================================================ -->
-  <!-- HERO -->
-  <!-- ============================================================ -->
   <header class="relative overflow-hidden">
     <div class="absolute inset-0" style="background: linear-gradient(135deg, #0b1320 0%, #101a2e 50%, #0b1320 100%);"></div>
     <div class="absolute inset-0 paper-texture opacity-60"></div>
 
-    <!-- Corner ornaments -->
     <svg class="absolute top-6 left-6 w-24 h-24" style="color: rgba(176,138,74,0.4);" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1">
       <path d="M5 5 H40 M5 5 V40 M5 5 L20 20" />
       <circle cx="5" cy="5" r="2" fill="currentColor" />
@@ -187,33 +160,30 @@
     </svg>
 
     <div class="relative max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
-      <!-- Top label -->
       <div class="flex items-center justify-center gap-3 mb-8 fade-up">
         <div class="h-px w-10 bg-[#b08a4a]"></div>
-        <span class="font-serif italic text-[#d4b06a] tracking-[0.4em] text-xs uppercase">
+        <span class="italic text-[#d4b06a] tracking-[0.4em] text-xs uppercase font-bold">
           Professional Profile · MMXXVI
         </span>
         <div class="h-px w-10 bg-[#b08a4a]"></div>
       </div>
 
-      <div class="grid lg:grid-cols-[1fr_auto_1fr] gap-12 lg:gap-16 items-center">
-        <!-- Left -->
+      <div class="grid lg:grid-cols-[1.2fr_auto_1.2fr] gap-12 lg:gap-16 items-center">
         <div class="text-center lg:text-right fade-up delay-100">
-          <p class="font-serif italic text-[#b08a4a] text-lg mb-2">
+          <p class="italic text-[#b08a4a] text-lg mb-2 font-medium">
             — Kỹ sư · Học giả · Nghệ sĩ —
           </p>
-          <h1 class="font-serif text-5xl lg:text-7xl font-semibold text-[#f5efe2] leading-[0.95] tracking-tight">
+          <h1 class="text-5xl lg:text-6xl font-bold text-[#f5efe2] leading-tight tracking-tight whitespace-nowrap">
             Lê Mạnh <span class="text-gold-gradient">Can</span>
           </h1>
-          <p class="mt-6 text-sm tracking-[0.25em] uppercase text-[#f5efe2]/60">
+          <p class="mt-6 text-xs tracking-[0.22em] uppercase text-[#f5efe2]/60 font-bold">
             Kỹ sư Vật liệu · Học viên Cao học Kỹ thuật Hóa học
           </p>
-          <p class="mt-2 text-sm tracking-[0.2em] uppercase text-[#f5efe2]/50">
+          <p class="mt-2 text-xs tracking-[0.18em] uppercase text-[#f5efe2]/50 font-medium">
             Phó Phòng Thí Nghiệm · Cty CP Giám Định Nam Việt
           </p>
         </div>
 
-        <!-- Center portrait -->
         <div class="flex justify-center fade-up delay-300">
           <div class="portrait-frame w-64 sm:w-72 lg:w-80" style="aspect-ratio: 3/4;">
             <img src="images/portrait.jpg" alt="Chân dung Lê Mạnh Can"
@@ -221,34 +191,31 @@
           </div>
         </div>
 
-        <!-- Right -->
         <div class="text-center lg:text-left fade-up delay-200">
           <div class="flex lg:justify-start justify-center mb-5">
-            <div class="seal"><span class="text-lg leading-none">能</span></div>
+            <div class="seal"><span class="text-lg leading-none font-bold">能</span></div>
           </div>
-          <p class="font-serif text-2xl lg:text-3xl italic text-[#f5efe2]/90 leading-snug">
-            "Kiến tạo vật liệu của ngày mai,<br />
-            chuẩn hóa hệ thống của hôm nay."
+          <p class="text-2xl lg:text-3xl italic font-medium text-[#f5efe2]/90 leading-snug">
+            "Kiến tạo vật liệu của ngày mai,<br />chuẩn hóa hệ thống của hôm nay."
           </p>
-          <div class="mt-6 inline-flex items-center gap-2 text-xs tracking-[0.3em] uppercase text-[#d4b06a]">
+          <div class="mt-6 inline-flex items-center gap-2 text-xs tracking-[0.3em] uppercase text-[#d4b06a] font-bold">
             <svg viewBox="0 0 24 24" class="w-2.5 h-2.5" fill="currentColor"><path d="M12 2 L22 12 L12 22 L2 12 Z" opacity="0.25"/><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg>
             <span>Vietnam · Est. Engineer</span>
           </div>
         </div>
       </div>
 
-      <!-- Professional Headline -->
       <div class="mt-20 max-w-4xl mx-auto text-center fade-up delay-400">
         <div class="ornate-divider">
           <svg viewBox="0 0 24 24" class="w-3 h-3" fill="#b08a4a"><path d="M12 2 L22 12 L12 22 L2 12 Z" opacity="0.25"/><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg>
-          <span class="font-serif italic text-[#b08a4a] tracking-[0.3em] text-xs uppercase">Professional Headline</span>
+          <span class="italic text-[#b08a4a] tracking-[0.3em] text-xs uppercase font-bold">Professional Headline</span>
           <svg viewBox="0 0 24 24" class="w-3 h-3" fill="#b08a4a"><path d="M12 2 L22 12 L12 22 L2 12 Z" opacity="0.25"/><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg>
         </div>
-        <p class="font-serif text-2xl lg:text-3xl text-[#f5efe2] leading-relaxed">
+        <p class="text-2xl lg:text-3xl text-[#f5efe2] leading-relaxed px-4 font-medium">
           <span class="text-[#d4b06a]">Nghiên cứu</span> kiến tạo vật liệu xanh,
           <span class="text-[#d4b06a]">chuẩn hóa</span> hệ thống thí nghiệm bằng tự động hóa &amp; AI —
-          <span class="italic">hòa quyện chất khoa học sắc bén</span> cùng
-          <span class="italic">hồn thơ Á Đông sâu lắng</span>.
+          <span class="italic text-slate-300">hòa quyện chất khoa học sắc bén</span> cùng
+          <span class="italic text-amber-100/70">hồn thơ Á Đông sâu lắng</span>.
         </p>
       </div>
     </div>
@@ -256,64 +223,44 @@
     <div class="absolute bottom-0 inset-x-0 h-24" style="background: linear-gradient(to bottom, transparent, #0b1320);"></div>
   </header>
 
-  <!-- ============================================================ -->
-  <!-- EXECUTIVE SUMMARY -->
-  <!-- ============================================================ -->
   <section class="relative py-24 lg:py-32 bg-[#0b1320]">
     <div class="absolute inset-0 paper-texture opacity-40"></div>
     <div class="relative max-w-4xl mx-auto px-6 lg:px-12">
-      <p class="text-center text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3">
-        I · Executive Summary
-      </p>
-      <h2 class="text-center font-serif text-4xl lg:text-5xl text-[#f5efe2] mb-10">
-        Tầm Nhìn &amp; Giá Trị Cốt Lõi
-      </h2>
+      <p class="text-center text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3 font-bold">I · Executive Summary</p>
+      <h2 class="text-center text-4xl lg:text-5xl text-[#f5efe2] mb-6 font-bold">Tầm Nhìn &amp; Giá Trị Cốt Lõi</h2>
       <div class="ornate-divider">
         <svg viewBox="0 0 24 24" class="w-3 h-3" fill="#b08a4a"><path d="M12 2 L22 12 L12 22 L2 12 Z" opacity="0.25"/><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg>
         <svg viewBox="0 0 24 24" class="w-3 h-3" fill="#b08a4a"><path d="M12 2 L22 12 L12 22 L2 12 Z" opacity="0.25"/><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg>
       </div>
 
-      <p class="drop-cap font-serif text-xl lg:text-2xl leading-[1.8] text-[#f5efe2]/90 text-justify">
-        Là một kỹ sư vật liệu mang trong mình
-        <em class="text-[#d4b06a] not-italic font-medium">tư duy khoa học sắc bén</em> và
-        <em class="text-[#d4b06a] not-italic font-medium">tâm hồn văn hóa sâu sắc</em>,
-        tôi tin rằng mỗi công thức hóa học đều ẩn chứa một nhịp điệu, và mỗi quy trình quản trị
-        đều cần được viết ra như một bài thơ — chỉn chu, hàm súc, và có chiều sâu. Sứ mệnh của tôi là
-        <span class="text-[#f5efe2] font-medium">kiến tạo những vật liệu bền vững từ nguồn lực bản địa</span>,
-        đồng thời <span class="text-[#f5efe2] font-medium">chuẩn hóa các hệ thống thí nghiệm theo chuẩn mực quốc tế ISO 17025</span>
-        — biến phòng thí nghiệm trở thành nơi mà sự chính xác của khoa học gặp gỡ sự tinh tế của quản trị.
+      <p class="drop-cap text-xl lg:text-2xl leading-[1.9] text-[#f5efe2]/90 text-justify font-medium">
+        Là một kỹ sư vật liệu mang trong mình <em class="text-[#d4b06a] not-italic font-bold">tư duy khoa học sắc bén</em> và <em class="text-[#d4b06a] not-italic font-bold">tâm hồn văn hóa sâu sắc</em>, tôi tin rằng mỗi công thức hóa học đều ẩn chứa một nhịp điệu, và mỗi quy trình quản trị đều cần được viết ra như một bài thơ — chỉn chu, hàm súc, và có chiều sâu. Sứ mệnh của tôi là <span class="text-[#f5efe2] font-bold">kiến tạo những vật liệu bền vững từ nguồn lực bản địa</span>, đồng thời <span class="text-[#f5efe2] font-bold">chuẩn hóa các hệ thống thí nghiệm theo chuẩn mực quốc tế ISO 17025</span> — biến phòng thí nghiệm trở thành nơi mà sự chính xác của khoa học gặp gỡ sự tinh tế của quản trị.
       </p>
 
       <blockquote class="mt-12 relative pl-8 lg:pl-12 border-l-2 border-[#b08a4a]">
-        <span class="absolute -left-3 -top-4 font-serif text-7xl leading-none" style="color: rgba(176,138,74,0.4);">"</span>
-        <p class="font-serif italic text-2xl lg:text-3xl text-[#d4b06a] leading-snug">
+        <span class="absolute -left-3 -top-4 text-7xl leading-none opacity-30" style="color: #b08a4a;">"</span>
+        <p class="italic text-2xl lg:text-3xl text-[#d4b06a] leading-snug font-medium">
           Sự chính xác của khoa học phải đi đôi với sự tinh tế của quản trị.
         </p>
-        <footer class="mt-3 text-sm tracking-[0.25em] uppercase text-[#f5efe2]/50">— Triết lý làm việc</footer>
+        <footer class="mt-3 text-sm tracking-[0.25em] uppercase text-[#f5efe2]/50 font-bold">— Triết lý làm việc</footer>
       </blockquote>
     </div>
   </section>
 
-  <!-- ============================================================ -->
-  <!-- EXPERTISE PILLARS -->
-  <!-- ============================================================ -->
   <section class="relative py-24 lg:py-32" style="background: linear-gradient(to bottom, #0b1320, #0d1626, #0b1320);">
     <div class="absolute inset-0 paper-texture opacity-30"></div>
     <div class="relative max-w-7xl mx-auto px-6 lg:px-12">
       <div class="text-center mb-16">
-        <p class="text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3">II · The Expertise Pillars</p>
-        <h2 class="font-serif text-4xl lg:text-5xl text-[#f5efe2]">
-          Ba Trụ Cột <span class="text-gold-gradient">Năng Lực</span>
-        </h2>
-        <p class="font-serif italic text-[#f5efe2]/60 mt-4 max-w-2xl mx-auto">
+        <p class="text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3 font-bold">II · The Expertise Pillars</p>
+        <h2 class="text-4xl lg:text-5xl text-[#f5efe2] font-bold">Ba Trụ Cột <span class="text-gold-gradient">Năng Lực</span></h2>
+        <p class="italic text-[#f5efe2]/60 mt-4 max-w-2xl mx-auto font-medium">
           Ba lĩnh vực giao thoa tạo nên một định vị chuyên gia duy nhất — nơi nghiên cứu, quản trị và sáng tạo cùng cộng hưởng.
         </p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
-        <!-- Pillar I -->
-        <article class="pillar-card relative bg-[#101a2e]/60 backdrop-blur border border-[#b08a4a]/20 p-8 lg:p-10 fade-up">
-          <span class="absolute top-4 right-6 font-serif text-7xl leading-none select-none" style="color: rgba(176,138,74,0.15);">I</span>
+        <article class="pillar-card relative bg-[#101a2e]/60 backdrop-blur border border-[#b08a4a]/20 p-8 lg:p-10 rounded">
+          <span class="absolute top-4 right-6 text-7xl leading-none select-none opacity-10" style="color: #b08a4a;">I</span>
           <div class="text-[#d4b06a] mb-6">
             <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M24 4 L40 14 V34 L24 44 L8 34 V14 Z" />
@@ -321,23 +268,22 @@
               <circle cx="24" cy="24" r="3" fill="currentColor" />
             </svg>
           </div>
-          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Pillar I</p>
-          <h3 class="font-serif text-2xl lg:text-3xl text-[#f5efe2] mb-1">Nghiên Cứu Vật Liệu</h3>
-          <p class="font-serif italic text-sm text-[#d4b06a] mb-5">Materials R&amp;D · Composite Innovation</p>
+          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Pillar I</p>
+          <h3 class="text-2xl lg:text-3xl text-[#f5efe2] mb-1 font-bold">Nghiên Cứu Vật Liệu</h3>
+          <p class="italic text-sm text-[#d4b06a] mb-5 font-medium">Materials R&amp;D · Composite Innovation</p>
           <div class="h-px w-12 bg-[#b08a4a] mb-5"></div>
-          <p class="text-[#f5efe2]/80 leading-relaxed mb-6 text-[15px]">
+          <p class="text-[#f5efe2]/80 leading-relaxed mb-6 text-[15px] text-justify font-medium">
             Nghiên cứu chế tạo vật liệu composite gia cường sợi rơm — biến phụ phẩm nông nghiệp thành giải pháp cách nhiệt, chống cháy bền vững cho ngành xây dựng Việt Nam.
           </p>
           <ul class="space-y-2">
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Công bố trên Vietnam Journal of Science and Technology</span></li>
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Vật liệu xanh từ phụ phẩm bản địa</span></li>
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Ứng dụng cách nhiệt · chống cháy</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Công bố trên Vietnam Journal of Science and Technology</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Vật liệu xanh từ phụ phẩm bản địa</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Ứng dụng cách nhiệt · chống cháy</span></li>
           </ul>
         </article>
 
-        <!-- Pillar II -->
-        <article class="pillar-card relative bg-[#101a2e]/60 backdrop-blur border border-[#b08a4a]/20 p-8 lg:p-10 fade-up delay-200">
-          <span class="absolute top-4 right-6 font-serif text-7xl leading-none select-none" style="color: rgba(176,138,74,0.15);">II</span>
+        <article class="pillar-card relative bg-[#101a2e]/60 backdrop-blur border border-[#b08a4a]/20 p-8 lg:p-10 rounded">
+          <span class="absolute top-4 right-6 text-7xl leading-none select-none opacity-10" style="color: #b08a4a;">II</span>
           <div class="text-[#d4b06a] mb-6">
             <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.5">
               <rect x="6" y="10" width="36" height="28" rx="2" />
@@ -346,23 +292,22 @@
               <path d="M34 25 V29 L37 31" />
             </svg>
           </div>
-          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Pillar II</p>
-          <h3 class="font-serif text-2xl lg:text-3xl text-[#f5efe2] mb-1">Quản Trị Hệ Thống</h3>
-          <p class="font-serif italic text-sm text-[#d4b06a] mb-5">Lab Automation · ISO 17025 Standardization</p>
+          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Pillar II</p>
+          <h3 class="text-2xl lg:text-3xl text-[#f5efe2] mb-1 font-bold">Quản Trị Hệ Thống</h3>
+          <p class="italic text-sm text-[#d4b06a] mb-5 font-medium">Lab Automation · ISO 17025 Standardization</p>
           <div class="h-px w-12 bg-[#b08a4a] mb-5"></div>
-          <p class="text-[#f5efe2]/80 leading-relaxed mb-6 text-[15px]">
+          <p class="text-[#f5efe2]/80 leading-relaxed mb-6 text-[15px] text-justify font-medium">
             Kiến tạo và triển khai mô hình tự động hóa hệ thống tính toán kết quả thí nghiệm theo chuẩn mực ISO 17025 — nâng tầm năng lực vận hành phòng thí nghiệm tại Cty CP Giám Định Nam Việt.
           </p>
           <ul class="space-y-2">
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Tự động hóa quy trình tính toán</span></li>
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Chuẩn hóa theo ISO/IEC 17025</span></li>
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Vai trò Phó Phòng Thí Nghiệm</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Tự động hóa quy trình tính toán dữ liệu</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Chuẩn hóa tuyệt đối theo tiêu chuẩn ISO/IEC 17025</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Đảm bảo vai trò điều hành kỹ thuật của Phó phòng thí nghiệm</span></li>
           </ul>
         </article>
 
-        <!-- Pillar III -->
-        <article class="pillar-card relative bg-[#101a2e]/60 backdrop-blur border border-[#b08a4a]/20 p-8 lg:p-10 fade-up delay-400">
-          <span class="absolute top-4 right-6 font-serif text-7xl leading-none select-none" style="color: rgba(176,138,74,0.15);">III</span>
+        <article class="pillar-card relative bg-[#101a2e]/60 backdrop-blur border border-[#b08a4a]/20 p-8 lg:p-10 rounded">
+          <span class="absolute top-4 right-6 text-7xl leading-none select-none opacity-10" style="color: #b08a4a;">III</span>
           <div class="text-[#d4b06a] mb-6">
             <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.5">
               <circle cx="24" cy="24" r="6" />
@@ -370,90 +315,68 @@
               <circle cx="24" cy="40" r="2.5" />
               <circle cx="8" cy="24" r="2.5" />
               <circle cx="40" cy="24" r="2.5" />
-              <circle cx="12" cy="12" r="2" />
-              <circle cx="36" cy="36" r="2" />
-              <path d="M24 10.5 V18 M24 30 V37.5 M10.5 24 H18 M30 24 H37.5 M13.5 13.5 L19.5 19.5 M28.5 28.5 L34.5 34.5" />
+              <path d="M24 10.5 V18 M24 30 V37.5 M10.5 24 H18 M30 24 H37.5" />
             </svg>
           </div>
-          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Pillar III</p>
-          <h3 class="font-serif text-2xl lg:text-3xl text-[#f5efe2] mb-1">Sáng Tạo Tri Thức</h3>
-          <p class="font-serif italic text-sm text-[#d4b06a] mb-5">AI Integration · Cultural Craftsmanship</p>
+          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Pillar III</p>
+          <h3 class="text-2xl lg:text-3xl text-[#f5efe2] mb-1 font-bold">Sáng Tạo Tri Thức</h3>
+          <p class="italic text-sm text-[#d4b06a] mb-5 font-medium">AI Integration · Cultural Craftsmanship</p>
           <div class="h-px w-12 bg-[#b08a4a] mb-5"></div>
-          <p class="text-[#f5efe2]/80 leading-relaxed mb-6 text-[15px]">
+          <p class="text-[#f5efe2]/80 leading-relaxed mb-6 text-[15px] text-justify font-medium">
             Tinh thông thiết bị phân tích chuyên sâu trong lĩnh vực vật liệu xây dựng, đồng thời ứng dụng các công nghệ trí tuệ nhân tạo (AI) để khuếch đại năng suất và chiều sâu của tri thức.
           </p>
           <ul class="space-y-2">
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Thiết bị phân tích vật liệu xây dựng</span></li>
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Tích hợp AI vào quy trình làm việc</span></li>
-            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Tư duy liên ngành Khoa học – Nghệ thuật</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Thiết bị phân tích vật liệu xây dựng chuyên sâu</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Tích hợp AI cao cấp vào quy trình làm việc tự động</span></li>
+            <li class="flex items-start gap-3 text-sm text-[#f5efe2]/70 font-medium"><svg viewBox="0 0 24 24" class="w-2.5 h-2.5 mt-1.5 flex-shrink-0" fill="#b08a4a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg><span>Tư duy liên ngành Khoa học và Nghệ thuật sâu lắng</span></li>
           </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================ -->
-  <!-- PERSONAL TOUCH - POEM -->
-  <!-- ============================================================ -->
   <section class="relative py-24 lg:py-32 overflow-hidden">
     <div class="absolute inset-0" style="background: linear-gradient(135deg, #1a1208 0%, #0f0a04 50%, #1a1208 100%);"></div>
     <div class="absolute inset-0 paper-texture opacity-80"></div>
 
-    <div class="absolute right-0 top-1/2 -translate-y-1/2 font-serif leading-none select-none pointer-events-none"
-         style="font-size: 28rem; color: rgba(176,138,74,0.04);" aria-hidden="true">詩</div>
-
     <div class="relative max-w-6xl mx-auto px-6 lg:px-12">
       <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-        <!-- Left -->
         <div>
-          <p class="text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3">III · Personal Touch — Dấu Ấn Riêng</p>
-          <h2 class="font-serif text-4xl lg:text-5xl text-[#f5efe2] leading-tight mb-6">
-            Khi <span class="text-gold-gradient">Khoa Học</span> gặp gỡ
-            <span class="text-gold-gradient italic">Thi Ca</span>
+          <p class="text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3 font-bold">III · Personal Touch — Dấu Ấn Riêng</p>
+          <h2 class="text-4xl lg:text-5xl text-[#f5efe2] leading-tight mb-6 font-bold">
+            Khi <span class="text-gold-gradient">Khoa Học</span> gặp gỡ <span class="text-gold-gradient italic">Thi Ca</span>
           </h2>
           <div class="h-px w-20 bg-[#b08a4a] mb-8"></div>
 
-          <p class="font-serif text-lg lg:text-xl text-[#f5efe2]/85 leading-[1.9] mb-6">
-            Bên cạnh phòng thí nghiệm với những con số chuẩn xác đến từng phần nghìn,
-            tôi tìm thấy <em class="text-[#d4b06a]">sự cân bằng trong niêm luật</em> của thể thơ
-            <span class="font-medium text-[#f5efe2]">Thất ngôn tứ tuyệt</span> — một thể thơ cổ điển đòi hỏi kỷ luật tuyệt đối về vần điệu, nhưng cho phép tâm hồn được bay xa trong bốn câu, hai mươi tám chữ.
+          <p class="text-lg lg:text-xl text-[#f5efe2]/85 leading-[1.9] mb-6 text-justify font-medium">
+            Bên cạnh phòng thí nghiệm với những con số chuẩn xác đến từng phần nghìn, tôi tìm thấy <em class="text-[#d4b06a]">sự cân bằng trong niêm luật</em> của thể thơ <span class="font-bold text-[#f5efe2]">Thất ngôn tứ tuyệt</span> — một thể thơ cổ điển đòi hỏi kỷ luật tuyệt đối về vần điệu, nhưng cho phép tâm hồn được bay xa trong bốn câu, hai mươi tám chữ.
           </p>
 
-          <p class="text-[#f5efe2]/70 leading-relaxed mb-8">
-            Chính kỷ luật ấy — sự tương đồng kỳ lạ giữa
-            <em class="text-[#d4b06a] not-italic">cấu trúc một bài tứ tuyệt</em> và
-            <em class="text-[#d4b06a] not-italic">cấu trúc một quy trình ISO</em>
-            — đã hun đúc nên một tư duy đặc biệt: <span class="text-[#f5efe2]">logic mà bay bổng, nghiêm cẩn mà tinh tế</span>. Đây chính là
-            <span class="font-medium text-[#d4b06a]">di sản tư duy</span> mà tôi mang theo trong mỗi báo cáo và mỗi cuộc họp chuyên môn.
+          <p class="text-[#f5efe2]/70 leading-relaxed mb-8 text-justify font-medium">
+            Chính kỷ luật ấy — sự tương đồng kỳ lạ giữa <em class="text-[#d4b06a] not-italic">cấu trúc một bài tứ tuyệt</em> và <em class="text-[#d4b06a] not-italic">cấu trúc một quy trình ISO</em> — đã hun đúc nên một tư duy đặc biệt: <span class="text-[#f5efe2] font-bold">logic mà bay bổng, nghiêm cẩn mà tinh tế</span>. Đây chính là di sản tư duy mà tôi mang theo trong mỗi báo cáo và cuộc họp chuyên môn.
           </p>
 
           <div class="inline-flex items-center gap-3 px-5 py-3 border border-[#b08a4a]/40 bg-[#b08a4a]/5">
             <svg viewBox="0 0 24 24" class="w-3 h-3" fill="#d4b06a"><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg>
-            <span class="font-serif italic text-[#f5efe2]/80 text-sm tracking-wide">"Logic là xương, Thi ca là hồn."</span>
+            <span class="italic text-[#f5efe2]/80 text-sm tracking-wide font-bold">"Logic là xương, Thi ca là hồn."</span>
           </div>
         </div>
 
-        <!-- Right - Poem card -->
         <div class="relative">
-          <div class="relative bg-[#0b1320]/80 border border-[#b08a4a]/30 p-10 lg:p-14 shadow-2xl">
-            <svg class="absolute top-3 left-3 w-8 h-8 text-[#b08a4a]" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1"><path d="M2 14 V2 H14 M2 2 L10 10"/></svg>
-            <svg class="absolute top-3 right-3 w-8 h-8 text-[#b08a4a]" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1"><path d="M30 14 V2 H18 M30 2 L22 10"/></svg>
-            <svg class="absolute bottom-3 left-3 w-8 h-8 text-[#b08a4a]" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1"><path d="M2 18 V30 H14 M2 30 L10 22"/></svg>
-            <svg class="absolute bottom-3 right-3 w-8 h-8 text-[#b08a4a]" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1"><path d="M30 18 V30 H18 M30 30 L22 22"/></svg>
-
-            <p class="text-center text-xs tracking-[0.35em] uppercase text-[#b08a4a] mb-2">Thất Ngôn Tứ Tuyệt</p>
-            <p class="text-center font-serif italic text-[#d4b06a] mb-8">~ Khoa Học &amp; Thi Ca ~</p>
+          <div class="relative bg-[#0b1320]/80 border border-[#b08a4a]/30 p-10 lg:p-14 shadow-2xl rounded">
+            <p class="text-center text-xs tracking-[0.35em] uppercase text-[#b08a4a] mb-2 font-bold">Thất Ngôn Tứ Tuyệt</p>
+            <p class="text-center italic text-[#d4b06a] mb-8 font-bold">~ Khoa Học &amp; Thi Ca ~</p>
 
             <div class="space-y-4 text-center">
-              <p class="poem-line text-xl lg:text-2xl text-[#f5efe2]">Khoa học ngàn năm vạch lối đi,</p>
-              <p class="poem-line text-xl lg:text-2xl text-[#f5efe2]">Thi ca một thuở dệt xuân thì.</p>
-              <p class="poem-line text-xl lg:text-2xl text-[#f5efe2]">Phương trình gói gọn huyền vi vũ,</p>
-              <p class="poem-line text-xl lg:text-2xl text-[#f5efe2]">Vần luật đong đầy vạn nghĩ suy.</p>
+              <p class="poem-line text-xl lg:text-2xl text-[#f5efe2] font-medium">Khoa học ngàn năm vạch lối đi,</p>
+              <p class="poem-line text-xl lg:text-2xl text-[#f5efe2] font-medium">Thi ca một thuở dệt xuân thì.</p>
+              <p class="poem-line text-xl lg:text-2xl text-[#f5efe2] font-medium">Phương trình gói gọn huyền vi vũ,</p>
+              <p class="poem-line text-xl lg:text-2xl text-[#f5efe2] font-medium">Vần luật đong đầy vạn nghĩ suy.</p>
             </div>
 
             <div class="mt-10 flex items-center justify-center gap-3">
               <div class="h-px w-12 bg-[#b08a4a]/50"></div>
-              <span class="font-serif italic text-xs text-[#f5efe2]/50 tracking-widest">— Lê Mạnh Can —</span>
+              <span class="italic text-xs text-[#f5efe2]/50 tracking-widest font-bold">— Lê Mạnh Can —</span>
               <div class="h-px w-12 bg-[#b08a4a]/50"></div>
             </div>
           </div>
@@ -462,17 +385,12 @@
     </div>
   </section>
 
-  <!-- ============================================================ -->
-  <!-- ACHIEVEMENTS / MILESTONES -->
-  <!-- ============================================================ -->
   <section class="relative py-24 lg:py-32 bg-[#0b1320]">
     <div class="absolute inset-0 paper-texture opacity-30"></div>
     <div class="relative max-w-5xl mx-auto px-6 lg:px-12">
       <div class="text-center mb-16">
-        <p class="text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3">IV · Selected Milestones</p>
-        <h2 class="font-serif text-4xl lg:text-5xl text-[#f5efe2]">
-          Những <span class="text-gold-gradient">Dấu Mốc</span> Đã Kiến Tạo
-        </h2>
+        <p class="text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3 font-bold">IV · Selected Milestones</p>
+        <h2 class="text-4xl lg:text-5xl text-[#f5efe2] font-bold">Những <span class="text-gold-gradient">Dấu Mốc</span> Đã Kiến Tạo</h2>
       </div>
 
       <div class="relative">
@@ -480,36 +398,33 @@
              style="background: linear-gradient(to bottom, transparent, rgba(176,138,74,0.5), transparent);"></div>
 
         <div class="space-y-12">
-          <!-- Item 1 -->
           <div class="timeline-row relative grid md:grid-cols-2 gap-6 md:gap-12 items-center">
             <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-[#d4b06a]" style="box-shadow: 0 0 0 4px #0b1320, 0 0 0 5px #b08a4a;"></div>
-            <div class="timeline-card pl-12 md:pl-0 bg-[#101a2e]/70 border border-[#b08a4a]/20 p-6 lg:p-8">
-              <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Công Bố Khoa Học</p>
-              <h3 class="font-serif text-2xl text-[#f5efe2] mb-3">Vietnam Journal of Science and Technology</h3>
-              <p class="text-[#f5efe2]/70 text-[15px] leading-relaxed mb-4">Nghiên cứu chế tạo thành công vật liệu composite gia cường sợi rơm ứng dụng làm vật liệu cách nhiệt — chống cháy.</p>
-              <span class="inline-block text-[10px] tracking-[0.25em] uppercase px-3 py-1 border border-[#b08a4a]/40 text-[#d4b06a]">Peer-reviewed</span>
+            <div class="timeline-card pl-12 md:pl-0 bg-[#101a2e]/70 border border-[#b08a4a]/20 p-6 lg:p-8 rounded">
+              <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Công Bố Khoa Học</p>
+              <h3 class="text-2xl text-[#f5efe2] mb-3 font-bold">Vietnam Journal of Science and Technology</h3>
+              <p class="text-[#f5efe2]/70 text-[15px] leading-relaxed mb-4 font-medium">Nghiên cứu chế tạo thành công vật liệu composite gia cường sợi rơm ứng dụng làm vật liệu cách nhiệt — chống cháy.</p>
+              <span class="inline-block text-[10px] tracking-[0.25em] uppercase px-3 py-1 border border-[#b08a4a]/40 text-[#d4b06a] font-bold">Peer-reviewed</span>
             </div>
           </div>
 
-          <!-- Item 2 -->
           <div class="timeline-row relative grid md:grid-cols-2 gap-6 md:gap-12 items-center">
             <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-[#d4b06a]" style="box-shadow: 0 0 0 4px #0b1320, 0 0 0 5px #b08a4a;"></div>
-            <div class="timeline-card pl-12 md:pl-0 bg-[#101a2e]/70 border border-[#b08a4a]/20 p-6 lg:p-8">
-              <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Di Sản Quản Trị</p>
-              <h3 class="font-serif text-2xl text-[#f5efe2] mb-3">Mô hình Tự động hóa ISO 17025</h3>
-              <p class="text-[#f5efe2]/70 text-[15px] leading-relaxed mb-4">Xây dựng hệ thống tính toán kết quả thí nghiệm tự động, chuẩn hóa quy trình tại Cty CP Giám Định Nam Việt.</p>
-              <span class="inline-block text-[10px] tracking-[0.25em] uppercase px-3 py-1 border border-[#b08a4a]/40 text-[#d4b06a]">Lab Operation</span>
+            <div class="timeline-card pl-12 md:pl-0 bg-[#101a2e]/70 border border-[#b08a4a]/20 p-6 lg:p-8 rounded">
+              <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Di Sản Quản Trị</p>
+              <h3 class="text-2xl text-[#f5efe2] mb-3 font-bold">Mô hình Tự động hóa ISO 17025</h3>
+              <p class="text-[#f5efe2]/70 text-[15px] leading-relaxed mb-4 font-medium">Xây dựng hệ thống tính toán kết quả thí nghiệm tự động, chuẩn hóa quy trình tại Cty CP Giám Định Nam Việt.</p>
+              <span class="inline-block text-[10px] tracking-[0.25em] uppercase px-3 py-1 border border-[#b08a4a]/40 text-[#d4b06a] font-bold">Lab Operation</span>
             </div>
           </div>
 
-          <!-- Item 3 -->
           <div class="timeline-row relative grid md:grid-cols-2 gap-6 md:gap-12 items-center">
             <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-[#d4b06a]" style="box-shadow: 0 0 0 4px #0b1320, 0 0 0 5px #b08a4a;"></div>
-            <div class="timeline-card pl-12 md:pl-0 bg-[#101a2e]/70 border border-[#b08a4a]/20 p-6 lg:p-8">
-              <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Định Vị Hiện Tại</p>
-              <h3 class="font-serif text-2xl text-[#f5efe2] mb-3">Phó Phòng Thí Nghiệm — Nam Việt</h3>
-              <p class="text-[#f5efe2]/70 text-[15px] leading-relaxed mb-4">Dẫn dắt vận hành kỹ thuật, đồng thời theo đuổi bậc Cao học Kỹ thuật Hóa học để mở rộng biên độ chuyên môn.</p>
-              <span class="inline-block text-[10px] tracking-[0.25em] uppercase px-3 py-1 border border-[#b08a4a]/40 text-[#d4b06a]">Leadership</span>
+            <div class="timeline-card pl-12 md:pl-0 bg-[#101a2e]/70 border border-[#b08a4a]/20 p-6 lg:p-8 rounded">
+              <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Định Vị Hiện Tại</p>
+              <h3 class="text-2xl text-[#f5efe2] mb-3 font-bold">Phó Phòng Thí Nghiệm — Nam Việt</h3>
+              <p class="text-[#f5efe2]/70 text-[15px] leading-relaxed mb-4 font-medium">Dẫn dắt vận hành kỹ thuật, đồng thời theo đuổi bậc Cao học Kỹ thuật Hóa học để mở rộng biên độ chuyên môn.</p>
+              <span class="inline-block text-[10px] tracking-[0.25em] uppercase px-3 py-1 border border-[#b08a4a]/40 text-[#d4b06a] font-bold">Leadership</span>
             </div>
           </div>
         </div>
@@ -517,59 +432,51 @@
     </div>
   </section>
 
-  <!-- ============================================================ -->
-  <!-- TOOLKIT -->
-  <!-- ============================================================ -->
   <section class="relative py-20" style="background: linear-gradient(to bottom, #0b1320, #0d1626);">
     <div class="absolute inset-0 paper-texture opacity-20"></div>
     <div class="relative max-w-6xl mx-auto px-6 lg:px-12">
       <div class="text-center mb-12">
-        <p class="text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3">V · Technical Arsenal</p>
-        <h2 class="font-serif text-3xl lg:text-4xl text-[#f5efe2]">
-          Bộ Công Cụ <span class="text-gold-gradient">Chuyên Môn</span>
-        </h2>
+        <p class="text-xs tracking-[0.4em] uppercase text-[#b08a4a] mb-3 font-bold">V · Technical Arsenal</p>
+        <h2 class="text-3xl lg:text-4xl text-[#f5efe2] font-bold">Bộ Công Cụ <span class="text-gold-gradient">Chuyên Môn</span></h2>
       </div>
       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all">
-          <p class="font-serif text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors">ISO/IEC 17025</p>
-          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1">Lab Standard</p>
+        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all rounded">
+          <p class="text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors font-bold">ISO/IEC 17025</p>
+          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1 font-bold">Lab Standard</p>
         </div>
-        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all">
-          <p class="font-serif text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors">Lab Analytics</p>
-          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1">Vật liệu xây dựng</p>
+        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all rounded">
+          <p class="text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors font-bold">Lab Analytics</p>
+          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1 font-bold">Vật liệu xây dựng</p>
         </div>
-        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all">
-          <p class="font-serif text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors">Automation</p>
-          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1">Quy trình tính toán</p>
+        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all rounded">
+          <p class="text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors font-bold">Automation</p>
+          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1 font-bold">Quy trình tính toán</p>
         </div>
-        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all">
-          <p class="font-serif text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors">AI Integration</p>
-          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1">LLMs · Workflow</p>
+        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all rounded">
+          <p class="text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors font-bold">AI Integration</p>
+          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1 font-bold">LLMs · Workflow</p>
         </div>
-        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all">
-          <p class="font-serif text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors">Office Suite</p>
-          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1">Báo cáo chuyên sâu</p>
+        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all rounded">
+          <p class="text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors font-bold">Office Suite</p>
+          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1 font-bold">Báo cáo chuyên sâu</p>
         </div>
-        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all">
-          <p class="font-serif text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors">Composite R&amp;D</p>
-          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1">Sợi tự nhiên</p>
+        <div class="group border border-[#b08a4a]/25 bg-[#101a2e]/40 p-5 text-center hover:border-[#d4b06a] hover:bg-[#b08a4a]/5 transition-all rounded">
+          <p class="text-lg text-[#f5efe2] group-hover:text-[#d4b06a] transition-colors font-bold">Composite R&amp;D</p>
+          <p class="text-[10px] tracking-[0.2em] uppercase text-[#f5efe2]/50 mt-1 font-bold">Sợi tự nhiên</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================ -->
-  <!-- FOOTER -->
-  <!-- ============================================================ -->
   <footer class="relative bg-[#08101c] border-t border-[#b08a4a]/20 py-16">
     <div class="absolute inset-0 paper-texture opacity-30"></div>
     <div class="relative max-w-4xl mx-auto px-6 lg:px-12 text-center">
       <div class="flex justify-center mb-6">
-        <div class="seal"><span class="text-lg leading-none">能</span></div>
+        <div class="seal"><span class="text-lg leading-none font-bold">能</span></div>
       </div>
 
-      <h3 class="font-serif text-3xl lg:text-4xl text-[#f5efe2] mb-4">Lê Mạnh Can</h3>
-      <p class="font-serif italic text-[#d4b06a] mb-8">"Khoa học là nghề. Thi ca là nghiệp. Quản trị là đạo."</p>
+      <h3 class="text-3xl lg:text-4xl text-[#f5efe2] mb-4 font-bold">Lê Mạnh Can</h3>
+      <p class="italic text-[#d4b06a] mb-8 font-bold">"Khoa học là nghề. Thi ca là nghiệp. Quản trị là đạo."</p>
 
       <div class="ornate-divider">
         <svg viewBox="0 0 24 24" class="w-3 h-3" fill="#b08a4a"><path d="M12 2 L22 12 L12 22 L2 12 Z" opacity="0.25"/><path d="M12 6 L18 12 L12 18 L6 12 Z"/></svg>
@@ -578,23 +485,23 @@
 
       <div class="grid sm:grid-cols-3 gap-6 text-sm text-[#f5efe2]/70">
         <div>
-          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Định Vị</p>
-          <p>Phó Phòng Thí Nghiệm</p>
-          <p class="text-[#f5efe2]/50">Cty CP Giám Định Nam Việt</p>
+          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Định Vị</p>
+          <p class="font-medium">Phó Phòng Thí Nghiệm</p>
+          <p class="text-[#f5efe2]/50 font-medium">Cty CP Giám Định Nam Việt</p>
         </div>
         <div>
-          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Học Vấn</p>
-          <p>Kỹ sư Vật liệu</p>
-          <p class="text-[#f5efe2]/50">Học viên Cao học Kỹ thuật Hóa học</p>
+          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Học Vấn</p>
+          <p class="font-medium">Kỹ sư Vật liệu</p>
+          <p class="text-[#f5efe2]/50 font-medium">Học viên Cao học Kỹ thuật Hóa học</p>
         </div>
         <div>
-          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2">Triết Lý</p>
-          <p>Chính xác · Tinh tế</p>
-          <p class="text-[#f5efe2]/50">Khoa học · Thi ca</p>
+          <p class="text-xs tracking-[0.3em] uppercase text-[#b08a4a] mb-2 font-bold">Triết Lý</p>
+          <p class="font-medium">Chính xác · Tinh tế</p>
+          <p class="text-[#f5efe2]/50 font-medium">Khoa học · Thi ca</p>
         </div>
       </div>
 
-      <p class="mt-12 text-[11px] tracking-[0.3em] uppercase text-[#f5efe2]/30">
+      <p class="mt-12 text-[11px] tracking-[0.3em] uppercase text-[#f5efe2]/30 font-bold">
         © MMXXVI · Professional Profile · Crafted with discipline &amp; poetry
       </p>
     </div>
